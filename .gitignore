@@ -1,0 +1,15 @@
+# Local editor state is not project source.
+**/.vscode/
+*.code-workspace
+
+# Generated firmware outputs and SDK configuration backups.
+**/.pio/
+sdkconfig*.old
+**/sdkconfig*.old
+
+# Local network credentials.
+**/include/secrets.h
+
+# Host verification output stays in the requested temporary directory.
+*.exe
+__pycache__/

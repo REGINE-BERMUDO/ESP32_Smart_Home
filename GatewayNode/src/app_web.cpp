@@ -4,6 +4,7 @@
 #include "esp_log.h"
 #include <cstring>
 #include <cstdio>
+#include <cstdint>
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
 #include "freertos/semphr.h"
@@ -26,27 +27,27 @@ static esp_err_t homeHandler(httpd_req_t *request)
 {
     httpd_resp_set_type(request, "text/html; charset=utf-8");
     httpd_resp_set_hdr(request, "Cache-Control", "no-store");
-    return httpd_resp_send(request, reinterpret_cast<const char *>(pageStart), pageEnd - pageStart);
+    return httpd_resp_send(request, reinterpret_cast<const char *>(pageStart), reinterpret_cast<std::uintptr_t>(pageEnd) - reinterpret_cast<std::uintptr_t>(pageStart));
 }
 
 static esp_err_t scriptHandler(httpd_req_t *request)
 {
     httpd_resp_set_type(request, "application/javascript; charset=utf-8");
     httpd_resp_set_hdr(request, "Cache-Control", "no-store");
-    return httpd_resp_send(request, reinterpret_cast<const char *>(scriptStart), scriptEnd - scriptStart);
+    return httpd_resp_send(request, reinterpret_cast<const char *>(scriptStart), reinterpret_cast<std::uintptr_t>(scriptEnd) - reinterpret_cast<std::uintptr_t>(scriptStart));
 }
 
 static esp_err_t fontHandler(httpd_req_t *request)
 {
     httpd_resp_set_type(request, "font/woff2");
     httpd_resp_set_hdr(request, "Cache-Control", "public, max-age=86400");
-    return httpd_resp_send(request, reinterpret_cast<const char *>(fontStart), fontEnd - fontStart);
+    return httpd_resp_send(request, reinterpret_cast<const char *>(fontStart), reinterpret_cast<std::uintptr_t>(fontEnd) - reinterpret_cast<std::uintptr_t>(fontStart));
 }
 
 static esp_err_t licenseHandler(httpd_req_t *request)
 {
     httpd_resp_set_type(request, "text/plain; charset=utf-8");
-    return httpd_resp_send(request, reinterpret_cast<const char *>(licenseStart), licenseEnd - licenseStart);
+    return httpd_resp_send(request, reinterpret_cast<const char *>(licenseStart), reinterpret_cast<std::uintptr_t>(licenseEnd) - reinterpret_cast<std::uintptr_t>(licenseStart));
 }
 
 static esp_err_t handleCommand(httpd_req_t *request, bool on)
@@ -176,7 +177,7 @@ void setupWeb(void)
     ESP_ERROR_CHECK(streamSlots != nullptr ? ESP_OK : ESP_ERR_NO_MEM);
     ESP_ERROR_CHECK(httpd_start(&server, &config));
 
-    httpd_uri_t routes[] = {
+    const httpd_uri_t routes[] = {
         {.uri = "/", .method = HTTP_GET, .handler = homeHandler},
         {.uri = "/app.js", .method = HTTP_GET, .handler = scriptHandler},
         {.uri = "/inter-latin.woff2", .method = HTTP_GET, .handler = fontHandler},

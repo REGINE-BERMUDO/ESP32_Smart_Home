@@ -45,4 +45,5 @@ int main() {
     assert((sent == std::vector<bool>{true, false, false}));
     assert(waits.back() == portMAX_DELAY); // No continuous background retransmission.
     std::puts("State reporter: bounded retries, latest state, coalescing, and setup failure passed.");
+    return 0;
 }

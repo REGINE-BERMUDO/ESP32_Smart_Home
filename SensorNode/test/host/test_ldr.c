@@ -60,4 +60,5 @@ int main(void)
     run(40, 2);
     assert(calls == 3 && publishedAt[0] == 150 && publishedAt[1] == 650 && publishedAt[2] == 1150);
     puts("LDR task: stable startup, light changes, chatter rejection, and bounded retries passed.");
+    return 0;
 }

@@ -71,4 +71,5 @@ int main()
     assert(chunks[2] == "data: {\"state\":\"off\"}\n\n");
     assert(ticks == 2300); // Two-second heartbeat, then simulated disconnect.
     std::puts("SSE handler: capacity, allocation failures, state updates, heartbeat, and disconnect cleanup passed.");
+    return 0;
 }
