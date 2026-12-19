@@ -350,6 +350,10 @@ See [the hardware acceptance checklist](docs/LIVE_STATE_TEST.md) for repeatable 
 
 ## <img src="docs/assets/icons/records.svg" width="26" height="26" alt=""> Demo & project records
 
+### Lab 2 video demonstration
+
+https://github.com/user-attachments/assets/b0bd2d7d-5d78-4c6f-8fdb-e7f501caadd9
+
 ### Evidence to attach
 
 | Record | What to capture | Status |
@@ -358,7 +362,7 @@ See [the hardware acceptance checklist](docs/LIVE_STATE_TEST.md) for repeatable 
 | Node wiring | Gateway LED, relay IN1/LED, and LDR DO/LED connections | Photos to add |
 | Dashboard | Light/dark themes and confirmed ON/OFF states | Screenshots to add |
 | Provisioning | Node list, model bindings, and sensor publication destination | Screenshots to add; redact Mesh keys |
-| Functional demo | Web ON/OFF followed by covered/uncovered LDR behavior | Recording to add |
+| Functional demo | Web and LDR relay control demonstration | [Watch the Lab 2 recording](#lab-2-video-demonstration) |
 | Recovery results | Actual outcomes for the remaining acceptance checks | Record after testing |
 
 Add real photos, screenshots, and small clips under `docs/media/`, then replace the record status with a relative file link. For a larger recording, use a shared video or GitHub-hosted attachment link. Do not include passwords, private network details, or Mesh keys in screenshots.
