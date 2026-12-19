@@ -352,7 +352,15 @@ See [the hardware acceptance checklist](docs/LIVE_STATE_TEST.md) for repeatable 
 
 ### Lab 2 video demonstration
 
+<table align="center">
+<tr>
+<td align="center">
+
 https://github.com/user-attachments/assets/b0bd2d7d-5d78-4c6f-8fdb-e7f501caadd9
+
+</td>
+</tr>
+</table>
 
 ### Evidence to attach
 
