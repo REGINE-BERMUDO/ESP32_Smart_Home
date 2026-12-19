@@ -1,0 +1,23 @@
+Cppcheck 2.16.0: reviewed warning/performance/portability gate
+Scope: three production translation units with host declarations; not whole-firmware analysis.
+Four pointer-subtraction findings for ESP-IDF linker start/end symbols are suppressed at exact lines only.
+The raw style-inclusive run is retained separately, including one const-array suggestion.
+
+$ cppcheck --enable=warning,performance,portability --error-exitcode=1 --suppress=missingIncludeSystem --template={file}:{line}: {severity}: {message} [{id}] --std=c++17 -Dasm(x)= -IGatewayNode/test/host/include -IGatewayNode/include --suppress=subtractPointers:*/app_web.cpp:29 --suppress=subtractPointers:*/app_web.cpp:36 --suppress=subtractPointers:*/app_web.cpp:43 --suppress=subtractPointers:*/app_web.cpp:49 GatewayNode/src/app_web.cpp
+Checking GatewayNode\src\app_web.cpp ...
+Checking GatewayNode\src\app_web.cpp: asm(x)=...
+
+
+Exit: 0
+$ cppcheck --enable=warning,performance,portability --error-exitcode=1 --suppress=missingIncludeSystem --template={file}:{line}: {severity}: {message} [{id}] --std=c11 -Dasm(x)= -ISensorNode/test/host/include -ISensorNode/include SensorNode/src/ldr.c
+Checking SensorNode\src\ldr.c ...
+Checking SensorNode\src\ldr.c: asm(x)=...
+
+
+Exit: 0
+$ cppcheck --enable=warning,performance,portability --error-exitcode=1 --suppress=missingIncludeSystem --template={file}:{line}: {severity}: {message} [{id}] --std=c++17 -Dasm(x)= -IRelayNode/test/host/include -IRelayNode/include RelayNode/src/state_reporter.cpp
+Checking RelayNode\src\state_reporter.cpp ...
+Checking RelayNode\src\state_reporter.cpp: asm(x)=...
+
+
+Exit: 0

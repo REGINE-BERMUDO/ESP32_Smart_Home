@@ -1,0 +1,32 @@
+✔ ON and OFF stay on the page and update only the last accepted request (46.9007ms)
+✔ reported relay state drives highlights even when it disagrees with a web request (9.0482ms)
+✔ unknown, failed HTTP, invalid JSON data, and lost status clear the highlight (4.7012ms)
+✔ status polling does not overlap and recovers after a timed-out request (1.7238ms)
+✔ rapid taps keep controls responsive and send only the latest queued intent (3.0872ms)
+✔ click feedback is immediate and labelled pending while reported state remains truthful (1.9601ms)
+✔ a rejected command removes the pending preview and restores the latest relay report (1.9032ms)
+✔ live relay updates change the UI without waiting for polling or a web request (1.2208ms)
+✔ a late polling response cannot overwrite a newer live relay event (1.8644ms)
+✔ an accepted OFF checks reported state even when a healthy-looking stream stalls (2.631ms)
+✔ post-command checks stop at a deadline or a live matching report (3.1517ms)
+✔ stream failures fall back to polling, clear stale state, and recover on reconnect (2.2342ms)
+✔ a stream reset preserves a fresh OFF report while fallback is pending (2.4194ms)
+✔ initial loading is checking, then a real relay report replaces it (2.3465ms)
+✔ one failed HTTP read preserves fresh live state but genuine stale state expires (2.1783ms)
+✔ failed follow-up reads preserve recent reports, never invent OFF, and stop at the deadline (1.3477ms)
+✔ silent or malformed streams do not leave a stale glowing ON icon (1.2222ms)
+✔ HTTP rejection preserves the previous request and explains recovery (0.8636ms)
+✔ lost response does not claim that a relay command failed or succeeded (0.9225ms)
+✔ a timed-out request releases the controls without silently resending (1.7853ms)
+✔ theme selection restores and saves the preference with accessible selected state (1.0714ms)
+✔ blocked browser storage does not break theme switching or relay controls (1.0876ms)
+✔ a superseded HTTP failure cannot erase the latest pending click (2.5021ms)
+✔ an unconfirmed preview expires back to the latest real report (2.3533ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 265.3453

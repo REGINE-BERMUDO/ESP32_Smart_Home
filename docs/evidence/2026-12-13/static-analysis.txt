@@ -1,0 +1,28 @@
+Cppcheck 2.16.0
+Scope: production HTTP server, LDR task, and relay-report worker with host interface declarations.
+SDK-dependent Mesh/Wi-Fi implementation paths are not covered.
+GNU asm symbol aliases elided with -Dasm(x)=; missing system-header notices suppressed.
+
+$ cppcheck --enable=warning,style,performance,portability --error-exitcode=1 --suppress=missingIncludeSystem --template={file}:{line}: {severity}: {message} [{id}] --std=c++17 -Dasm(x)= -IGatewayNode/test/host/include -IGatewayNode/include GatewayNode/src/app_web.cpp
+Checking GatewayNode\src\app_web.cpp ...
+Checking GatewayNode\src\app_web.cpp: asm(x)=...
+
+GatewayNode\src\app_web.cpp:29: error: Subtracting pointers that point to different objects [subtractPointers]
+GatewayNode\src\app_web.cpp:36: error: Subtracting pointers that point to different objects [subtractPointers]
+GatewayNode\src\app_web.cpp:43: error: Subtracting pointers that point to different objects [subtractPointers]
+GatewayNode\src\app_web.cpp:49: error: Subtracting pointers that point to different objects [subtractPointers]
+GatewayNode\src\app_web.cpp:179: style: Variable 'routes' can be declared as const array [constVariable]
+
+Exit: 1
+$ cppcheck --enable=warning,style,performance,portability --error-exitcode=1 --suppress=missingIncludeSystem --template={file}:{line}: {severity}: {message} [{id}] --std=c11 -Dasm(x)= -ISensorNode/test/host/include -ISensorNode/include SensorNode/src/ldr.c
+Checking SensorNode\src\ldr.c ...
+Checking SensorNode\src\ldr.c: asm(x)=...
+
+
+Exit: 0
+$ cppcheck --enable=warning,style,performance,portability --error-exitcode=1 --suppress=missingIncludeSystem --template={file}:{line}: {severity}: {message} [{id}] --std=c++17 -Dasm(x)= -IRelayNode/test/host/include -IRelayNode/include RelayNode/src/state_reporter.cpp
+Checking RelayNode\src\state_reporter.cpp ...
+Checking RelayNode\src\state_reporter.cpp: asm(x)=...
+
+
+Exit: 0

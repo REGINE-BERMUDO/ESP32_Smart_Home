@@ -1,0 +1,1035 @@
+Processing esp32dev (platform: espressif32; board: esp32dev; framework: espidf)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32dev.html
+PLATFORM: Espressif 32 (8.0.0) > Espressif ESP32 Dev Module
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES:
+ - framework-espidf @ 4.60100.0 (6.1.0)
+ - tool-cmake @ 3.30.2
+ - tool-esp-rom-elfs @ 0.0.1+20241011
+ - tool-esptool @ 2.50400.0 (5.4.0)
+ - tool-idf @ 1.0.1
+ - tool-mconf @ 1.4060000.20190628 (406.0.0)
+ - tool-ninja @ 1.9.0
+ - tool-riscv32-esp-elf-gdb @ 11.2.0+20220823
+ - tool-xtensa-esp-elf-gdb @ 11.2.0+20230208
+ - toolchain-esp32ulp @ 1.23800.240113 (2.38.0)
+ - toolchain-xtensa-esp-elf @ 15.2.0+20251204
+Reading CMake configuration...
+Generating assembly for certificate bundle...
+Warning! Flash memory size mismatch detected. Expected 4MB, found 2MB!
+Please select a proper value in your `sdkconfig.defaults` or via the `menuconfig` target!
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 0 compatible libraries
+Scanning dependencies...
+No dependencies
+Building in release mode
+Compiling .pio\build\esp32dev\src\app_ble.cpp.o
+Compiling .pio\build\esp32dev\src\main.cpp.o
+Compiling .pio\build\esp32dev\src\relay.cpp.o
+Compiling .pio\build\esp32dev\src\state_reporter.cpp.o
+Preprocessing linker script .pio\build\esp32dev\memory.ld
+Preprocessing linker script .pio\build\esp32dev\esp-idf\esp_system\ld\sections.ld.in
+platformio.exe : In file included from
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/proxy_server.h:13,
+At line:5 char:5
++     & 'C:/esp32/.platformio/penv/Scripts/platformio.exe' run -d ('C:/ ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (In file include...xy_server.h:13,:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+                 from
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:14,
+                 from C:/esp32_lab/ESP32_Smart_Home_Integration/Common/BLE/ble_mesh.h:20,
+                 from src/app_ble.cpp:2:
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h: In function 'void
+bt_mesh_net_recv(net_buf_simple*, int8_t, bt_mesh_net_if)':
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::ctx' [-Wmissing-field-initializers]
+  475 |     struct bt_mesh_net_rx rx = {0};
+      |                                  ^
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::seq' [-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::old_iv' [-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::new_key' [-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::friend_cred' [-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::ctl' [-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::net_if' [-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::local_match' [-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::friend_match' [-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::sbr_rpl' [-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::msg_cache_idx' [-Wmissing-field-initializers]
+src/app_ble.cpp: At global scope:
+src/app_ble.cpp:24:1: warning: missing initializer for member 'esp_ble_mesh_cfg_srv_t::model'
+[-Wmissing-field-initializers]
+   24 | };
+      | ^
+src/app_ble.cpp:24:1: warning: missing initializer for member 'esp_ble_mesh_cfg_srv_t::heartbeat_pub'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:24:1: warning: missing initializer for member 'esp_ble_mesh_cfg_srv_t::heartbeat_sub'
+[-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::model' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:29:5: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   29 |     ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffPub, 2 + 3, ROLE_NODE);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::publish_addr' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:29:5: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   29 |     ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffPub, 2 + 3, ROLE_NODE);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::app_idx' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:29:5: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   29 |     ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffPub, 2 + 3, ROLE_NODE);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::cred' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:29:5: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   29 |     ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffPub, 2 + 3, ROLE_NODE);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::send_rel' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:29:5: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   29 |     ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffPub, 2 + 3, ROLE_NODE);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::send_szmic' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:29:5: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   29 |     ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffPub, 2 + 3, ROLE_NODE);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::ttl' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:29:5: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   29 |     ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffPub, 2 + 3, ROLE_NODE);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::retransmit' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:29:5: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   29 |     ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffPub, 2 + 3, ROLE_NODE);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::period' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:29:5: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   29 |     ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffPub, 2 + 3, ROLE_NODE);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::period_div' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:29:5: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   29 |     ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffPub, 2 + 3, ROLE_NODE);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::fast_period' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:29:5: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   29 |     ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffPub, 2 + 3, ROLE_NODE);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::count' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:29:5: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   29 |     ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffPub, 2 + 3, ROLE_NODE);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::period_start' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:29:5: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   29 |     ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffPub, 2 + 3, ROLE_NODE);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::timer' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:29:5: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   29 |     ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffPub, 2 + 3, ROLE_NODE);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/app_ble.cpp:37:1: warning: missing initializer for member 'esp_ble_mesh_gen_onoff_srv_t::model'
+[-Wmissing-field-initializers]
+   37 | };
+      | ^
+src/app_ble.cpp:37:1: warning: missing initializer for member 'esp_ble_mesh_server_rsp_ctrl_t::status_auto_rsp'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:37:1: warning: missing initializer for member 'esp_ble_mesh_gen_onoff_srv_t::state'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:37:1: warning: missing initializer for member 'esp_ble_mesh_gen_onoff_srv_t::last'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:37:1: warning: missing initializer for member 'esp_ble_mesh_gen_onoff_srv_t::transition'
+[-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::model' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/models/include/esp_ble_mesh_health_model_
+api.h:55:9: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   55 |         ESP_BLE_MESH_MODEL_PUB_DEFINE(_name, (1 + 3 + (_max)), _role)
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/app_ble.cpp:40:1: note: in expansion of macro 'ESP_BLE_MESH_HEALTH_PUB_DEFINE'
+   40 | ESP_BLE_MESH_HEALTH_PUB_DEFINE(healthPub, 0, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::publish_addr' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/models/include/esp_ble_mesh_health_model_
+api.h:55:9: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   55 |         ESP_BLE_MESH_MODEL_PUB_DEFINE(_name, (1 + 3 + (_max)), _role)
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/app_ble.cpp:40:1: note: in expansion of macro 'ESP_BLE_MESH_HEALTH_PUB_DEFINE'
+   40 | ESP_BLE_MESH_HEALTH_PUB_DEFINE(healthPub, 0, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::app_idx' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/models/include/esp_ble_mesh_health_model_
+api.h:55:9: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   55 |         ESP_BLE_MESH_MODEL_PUB_DEFINE(_name, (1 + 3 + (_max)), _role)
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/app_ble.cpp:40:1: note: in expansion of macro 'ESP_BLE_MESH_HEALTH_PUB_DEFINE'
+   40 | ESP_BLE_MESH_HEALTH_PUB_DEFINE(healthPub, 0, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::cred' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/models/include/esp_ble_mesh_health_model_
+api.h:55:9: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   55 |         ESP_BLE_MESH_MODEL_PUB_DEFINE(_name, (1 + 3 + (_max)), _role)
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/app_ble.cpp:40:1: note: in expansion of macro 'ESP_BLE_MESH_HEALTH_PUB_DEFINE'
+   40 | ESP_BLE_MESH_HEALTH_PUB_DEFINE(healthPub, 0, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::send_rel' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/models/include/esp_ble_mesh_health_model_
+api.h:55:9: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   55 |         ESP_BLE_MESH_MODEL_PUB_DEFINE(_name, (1 + 3 + (_max)), _role)
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/app_ble.cpp:40:1: note: in expansion of macro 'ESP_BLE_MESH_HEALTH_PUB_DEFINE'
+   40 | ESP_BLE_MESH_HEALTH_PUB_DEFINE(healthPub, 0, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::send_szmic' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/models/include/esp_ble_mesh_health_model_
+api.h:55:9: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   55 |         ESP_BLE_MESH_MODEL_PUB_DEFINE(_name, (1 + 3 + (_max)), _role)
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/app_ble.cpp:40:1: note: in expansion of macro 'ESP_BLE_MESH_HEALTH_PUB_DEFINE'
+   40 | ESP_BLE_MESH_HEALTH_PUB_DEFINE(healthPub, 0, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::ttl' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/models/include/esp_ble_mesh_health_model_
+api.h:55:9: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   55 |         ESP_BLE_MESH_MODEL_PUB_DEFINE(_name, (1 + 3 + (_max)), _role)
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/app_ble.cpp:40:1: note: in expansion of macro 'ESP_BLE_MESH_HEALTH_PUB_DEFINE'
+   40 | ESP_BLE_MESH_HEALTH_PUB_DEFINE(healthPub, 0, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::retransmit' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/models/include/esp_ble_mesh_health_model_
+api.h:55:9: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   55 |         ESP_BLE_MESH_MODEL_PUB_DEFINE(_name, (1 + 3 + (_max)), _role)
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/app_ble.cpp:40:1: note: in expansion of macro 'ESP_BLE_MESH_HEALTH_PUB_DEFINE'
+   40 | ESP_BLE_MESH_HEALTH_PUB_DEFINE(healthPub, 0, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::period' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/models/include/esp_ble_mesh_health_model_
+api.h:55:9: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   55 |         ESP_BLE_MESH_MODEL_PUB_DEFINE(_name, (1 + 3 + (_max)), _role)
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/app_ble.cpp:40:1: note: in expansion of macro 'ESP_BLE_MESH_HEALTH_PUB_DEFINE'
+   40 | ESP_BLE_MESH_HEALTH_PUB_DEFINE(healthPub, 0, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::period_div' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/models/include/esp_ble_mesh_health_model_
+api.h:55:9: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   55 |         ESP_BLE_MESH_MODEL_PUB_DEFINE(_name, (1 + 3 + (_max)), _role)
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/app_ble.cpp:40:1: note: in expansion of macro 'ESP_BLE_MESH_HEALTH_PUB_DEFINE'
+   40 | ESP_BLE_MESH_HEALTH_PUB_DEFINE(healthPub, 0, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::fast_period' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/models/include/esp_ble_mesh_health_model_
+api.h:55:9: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   55 |         ESP_BLE_MESH_MODEL_PUB_DEFINE(_name, (1 + 3 + (_max)), _role)
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/app_ble.cpp:40:1: note: in expansion of macro 'ESP_BLE_MESH_HEALTH_PUB_DEFINE'
+   40 | ESP_BLE_MESH_HEALTH_PUB_DEFINE(healthPub, 0, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::count' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/models/include/esp_ble_mesh_health_model_
+api.h:55:9: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   55 |         ESP_BLE_MESH_MODEL_PUB_DEFINE(_name, (1 + 3 + (_max)), _role)
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/app_ble.cpp:40:1: note: in expansion of macro 'ESP_BLE_MESH_HEALTH_PUB_DEFINE'
+   40 | ESP_BLE_MESH_HEALTH_PUB_DEFINE(healthPub, 0, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::period_start' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/models/include/esp_ble_mesh_health_model_
+api.h:55:9: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   55 |         ESP_BLE_MESH_MODEL_PUB_DEFINE(_name, (1 + 3 + (_max)), _role)
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/app_ble.cpp:40:1: note: in expansion of macro 'ESP_BLE_MESH_HEALTH_PUB_DEFINE'
+   40 | ESP_BLE_MESH_HEALTH_PUB_DEFINE(healthPub, 0, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::timer' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/models/include/esp_ble_mesh_health_model_
+api.h:55:9: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   55 |         ESP_BLE_MESH_MODEL_PUB_DEFINE(_name, (1 + 3 + (_max)), _role)
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/app_ble.cpp:40:1: note: in expansion of macro 'ESP_BLE_MESH_HEALTH_PUB_DEFINE'
+   40 | ESP_BLE_MESH_HEALTH_PUB_DEFINE(healthPub, 0, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/proxy_server.h:13,
+                 from
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:14,
+                 from C:/esp32_lab/ESP32_Smart_Home_Integration/Common/BLE/ble_mesh.h:20,
+                 from src/main.cpp:4:
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h: In function 'void
+bt_mesh_net_recv(net_buf_simple*, int8_t, bt_mesh_net_if)':
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::ctx' [-Wmissing-field-initializers]
+  475 |     struct bt_mesh_net_rx rx = {0};
+      |                                  ^
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::seq' [-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::old_iv' [-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::new_key' [-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::friend_cred' [-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::ctl' [-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::net_if' [-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::local_match' [-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::friend_match' [-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::sbr_rpl' [-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/core/net.h:475:34: warning: missing
+initializer for member 'bt_mesh_net_rx::msg_cache_idx' [-Wmissing-field-initializers]
+src/app_ble.cpp:51:1: warning: missing initializer for member 'esp_ble_mesh_health_srv_t::model'
+[-Wmissing-field-initializers]
+   51 | };
+      | ^
+src/app_ble.cpp:51:1: warning: missing initializer for member 'esp_ble_mesh_health_srv_t::health_cb'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:51:1: warning: missing initializer for member 'esp_ble_mesh_health_srv_t::attention_timer'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:51:1: warning: missing initializer for member 'esp_ble_mesh_health_srv_t::attention_timer_start'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:51:1: warning: missing initializer for member 'esp_ble_mesh_health_test_t::company_id'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:51:1: warning: missing initializer for member 'esp_ble_mesh_health_test_t::prev_test_id'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:51:1: warning: missing initializer for member 'esp_ble_mesh_health_test_t::current_faults'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:51:1: warning: missing initializer for member 'esp_ble_mesh_health_test_t::registered_faults'
+[-Wmissing-field-initializers]
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::model' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:54:1: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   54 | ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffClientPub, 2 + 1, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::publish_addr' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:54:1: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   54 | ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffClientPub, 2 + 1, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::app_idx' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:54:1: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   54 | ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffClientPub, 2 + 1, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::cred' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:54:1: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   54 | ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffClientPub, 2 + 1, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::send_rel' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:54:1: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   54 | ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffClientPub, 2 + 1, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::send_szmic' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:54:1: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   54 | ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffClientPub, 2 + 1, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::ttl' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:54:1: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   54 | ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffClientPub, 2 + 1, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::retransmit' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:54:1: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   54 | ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffClientPub, 2 + 1, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::period' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:54:1: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   54 | ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffClientPub, 2 + 1, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::period_div' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:54:1: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   54 | ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffClientPub, 2 + 1, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::fast_period' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:54:1: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   54 | ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffClientPub, 2 + 1, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::count' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:54:1: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   54 | ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffClientPub, 2 + 1, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::period_start' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:54:1: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   54 | ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffClientPub, 2 + 1, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/esp32/.platformio/packages/framework-espidf/components/bt/esp_ble_mesh/api/esp_ble_mesh_defs.h:533:5: warning:
+missing initializer for member 'esp_ble_mesh_model_pub_t::timer' [-Wmissing-field-initializers]
+  533 |     }
+      |     ^
+src/app_ble.cpp:54:1: note: in expansion of macro 'ESP_BLE_MESH_MODEL_PUB_DEFINE'
+   54 | ESP_BLE_MESH_MODEL_PUB_DEFINE(onoffClientPub, 2 + 1, ROLE_NODE);
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::element_idx'
+[-Wmissing-field-initializers]
+   65 | };
+      | ^
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::model_idx'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::flags'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::element'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::cb' [-Wmissing-field-initializers]
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::element_idx'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::model_idx'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::flags'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::element'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::cb' [-Wmissing-field-initializers]
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::element_idx'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::model_idx'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::flags'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::element'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::cb' [-Wmissing-field-initializers]
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::element_idx'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::model_idx'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::flags'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::element'
+[-Wmissing-field-initializers]
+src/app_ble.cpp:65:1: warning: missing initializer for member 'esp_ble_mesh_model::cb' [-Wmissing-field-initializers]
+src/app_ble.cpp:72:1: warning: missing initializer for member 'esp_ble_mesh_elem_t::element_addr'
+[-Wmissing-field-initializers]
+   72 | };
+      | ^
+src/app_ble.cpp:79:1: warning: missing initializer for member 'esp_ble_mesh_comp_t::pid' [-Wmissing-field-initializers]
+   79 | };
+      | ^
+src/app_ble.cpp:79:1: warning: missing initializer for member 'esp_ble_mesh_comp_t::vid' [-Wmissing-field-initializers]
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\core\psa_crypto.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\core\psa_crypto_client.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\core\psa_crypto_random.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\core\psa_crypto_slot_management.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\core\psa_crypto_storage.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\core\psa_its_file.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\core\psa_util.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\core\tf_psa_crypto_config.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\core\tf_psa_crypto_version.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\core\psa_crypto_driver_wrappers_no_static.c.o
+Compiling .pio\build\esp32dev\mbedtls\port\psa_crypto_storage\esp_psa_its.c.o
+Compiling .pio\build\esp32dev\mbedtls\port\esp_hardware.c.o
+Compiling .pio\build\esp32dev\mbedtls\port\aes\esp_aes_xts.c.o
+Compiling .pio\build\esp32dev\mbedtls\port\aes\esp_aes_common.c.o
+Compiling .pio\build\esp32dev\mbedtls\port\aes\esp_aes.c.o
+Compiling .pio\build\esp32dev\mbedtls\port\aes\esp_aes_gcm.c.o
+Compiling .pio\build\esp32dev\mbedtls\port\psa_driver\esp_sha\psa_crypto_driver_esp_sha.c.o
+Compiling .pio\build\esp32dev\mbedtls\port\psa_driver\esp_sha\parallel_engine\psa_crypto_driver_esp_sha256.c.o
+Compiling .pio\build\esp32dev\mbedtls\port\psa_driver\esp_sha\parallel_engine\psa_crypto_driver_esp_sha512.c.o
+Compiling .pio\build\esp32dev\mbedtls\port\sha\esp_sha.c.o
+Compiling .pio\build\esp32dev\mbedtls\port\psa_driver\esp_mac\psa_crypto_driver_esp_hmac_transparent.c.o
+Compiling .pio\build\esp32dev\mbedtls\port\psa_driver\esp_sha\parallel_engine\psa_crypto_driver_esp_sha1.c.o
+Compiling .pio\build\esp32dev\mbedtls\port\sha\parallel_engine\sha.c.o
+Compiling .pio\build\esp32dev\mbedtls\port\psa_driver\esp_md\psa_crypto_driver_esp_md5.c.o
+Compiling .pio\build\esp32dev\mbedtls\port\bignum\esp_bignum.c.o
+Compiling .pio\build\esp32dev\mbedtls\port\bignum\bignum_alt.c.o
+Compiling .pio\build\esp32dev\mbedtls\port\psa_driver\esp_aes\psa_crypto_driver_esp_aes.c.o
+Compiling .pio\build\esp32dev\mbedtls\port\psa_driver\esp_aes\psa_crypto_driver_esp_aes_gcm.c.o
+Compiling .pio\build\esp32dev\mbedtls\port\psa_driver\esp_mac\psa_crypto_driver_esp_cmac.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\everest\library\x25519.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\everest\library\Hacl_Curve25519_joined.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\aes.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\aesce.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\aesni.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\aria.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\bignum.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\bignum_core.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\bignum_mod.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\bignum_mod_raw.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\block_cipher.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\camellia.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\ccm.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\chacha20.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\chacha20_neon.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\chachapoly.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\cipher.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\cipher_wrap.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\cmac.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\ctr_drbg.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\ecdsa.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\ecjpake.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\ecp.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\ecp_curves.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\ecp_curves_new.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\entropy.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\entropy_poll.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\gcm.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\hmac_drbg.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\md5.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\poly1305.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\psa_crypto_aead.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\psa_crypto_cipher.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\psa_crypto_ecp.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\psa_crypto_ffdh.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\psa_crypto_hash.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\psa_crypto_mac.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\psa_crypto_pake.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\psa_crypto_rsa.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\psa_crypto_xof.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\psa_util_internal.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\ripemd160.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\rsa.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\rsa_alt_helpers.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\sha1.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\sha256.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\sha3.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\builtin\src\sha512.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\p256-m\p256-m_driver_entrypoints.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\p256-m\p256-m\p256-m.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\pqcp\src\psa_crypto_mldsa.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\drivers\pqcp\src\wrap_mldsa_native.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\platform\memory_buffer_alloc.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\platform\platform.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\platform\platform_util.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\platform\threading.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\extras\lmots.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\extras\lms.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\extras\md.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\extras\nist_kw.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\extras\pk.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\extras\pk_ecc.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\extras\pk_rsa.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\extras\pk_wrap.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\extras\pkparse.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\extras\pkwrite.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\utilities\asn1parse.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\utilities\asn1write.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\utilities\base64.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\utilities\constant_time.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\utilities\oid.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\utilities\pem.c.o
+Compiling .pio\build\esp32dev\mbedtls\mbedtls\tf-psa-crypto\utilities\pkcs5.c.o
+Compiling .pio\build\esp32dev\ble_mesh.c.o
+Compiling .pio\build\esp32dev\led.c.o
+Compiling .pio\build\esp32dev\__pio_env\__dummy.S.o
+Compiling .pio\build\esp32dev\__pio_env\__dummy.c.o
+Compiling .pio\build\esp32dev\__pio_env\__dummy.cpp.o
+Compiling .pio\build\esp32dev\app_update\esp_ota_ops.c.o
+Archiving .pio\build\esp32dev\esp-idf\BLE\libBLE.a
+Archiving .pio\build\esp32dev\esp-idf\__pio_env\lib__pio_env.a
+Archiving .pio\build\esp32dev\esp-idf\mbedtls\mbedtls\tf-psa-crypto\core\libtfpsacrypto.a
+Archiving .pio\build\esp32dev\esp-idf\LED\libLED.a
+Indexing .pio\build\esp32dev\esp-idf\__pio_env\lib__pio_env.a
+Indexing .pio\build\esp32dev\esp-idf\BLE\libBLE.a
+Indexing .pio\build\esp32dev\esp-idf\LED\libLED.a
+Compiling .pio\build\esp32dev\bootloader_support\src\bootloader_common.c.o
+Indexing .pio\build\esp32dev\esp-idf\mbedtls\mbedtls\tf-psa-crypto\core\libtfpsacrypto.a
+Compiling .pio\build\esp32dev\bootloader_support\src\bootloader_common_loader.c.o
+Compiling .pio\build\esp32dev\bootloader_support\src\bootloader_clock_init.c.o
+Compiling .pio\build\esp32dev\bootloader_support\src\bootloader_mem.c.o
+Archiving .pio\build\esp32dev\esp-idf\app_update\libapp_update.a
+Compiling .pio\build\esp32dev\bootloader_support\src\bootloader_random.c.o
+Compiling .pio\build\esp32dev\bootloader_support\src\bootloader_efuse.c.o
+Indexing .pio\build\esp32dev\esp-idf\app_update\libapp_update.a
+Compiling .pio\build\esp32dev\bootloader_support\src\flash_encrypt.c.o
+Compiling .pio\build\esp32dev\bootloader_support\src\secure_boot.c.o
+Compiling .pio\build\esp32dev\bootloader_support\src\bootloader_random_esp32.c.o
+Compiling .pio\build\esp32dev\bootloader_support\bootloader_flash\src\bootloader_flash.c.o
+Compiling .pio\build\esp32dev\bootloader_support\bootloader_flash\src\flash_qio_mode.c.o
+Compiling .pio\build\esp32dev\bootloader_support\bootloader_flash\src\bootloader_flash_config_esp32.c.o
+Compiling .pio\build\esp32dev\bootloader_support\src\bootloader_utility.c.o
+Compiling .pio\build\esp32dev\bootloader_support\src\flash_partitions.c.o
+Compiling .pio\build\esp32dev\bootloader_support\src\esp_image_format.c.o
+Compiling .pio\build\esp32dev\bootloader_support\src\bootloader_sha.c.o
+Compiling .pio\build\esp32dev\bootloader_support\src\esp32\secure_boot_secure_features.c.o
+Compiling .pio\build\esp32dev\bt\common\btc\core\btc_alarm.c.o
+Compiling .pio\build\esp32dev\bt\common\api\esp_blufi_api.c.o
+Archiving .pio\build\esp32dev\esp-idf\bootloader_support\libbootloader_support.a
+Compiling .pio\build\esp32dev\bt\common\hci_log\bt_hci_log.c.o
+Compiling .pio\build\esp32dev\bt\common\btc\core\btc_manage.c.o
+Compiling .pio\build\esp32dev\bt\common\hci_log\bt_hci_log_insights.c.o
+Indexing .pio\build\esp32dev\esp-idf\bootloader_support\libbootloader_support.a
+Compiling .pio\build\esp32dev\bt\common\btc\core\btc_task.c.o
+Compiling .pio\build\esp32dev\bt\common\btc\profile\esp\blufi\blufi_prf.c.o
+Compiling .pio\build\esp32dev\bt\common\btc\profile\esp\blufi\blufi_protocol.c.o
+Compiling .pio\build\esp32dev\bt\common\osi\alarm.c.o
+Compiling .pio\build\esp32dev\bt\common\osi\allocator.c.o
+Compiling .pio\build\esp32dev\bt\common\osi\buffer.c.o
+Compiling .pio\build\esp32dev\bt\common\osi\config.c.o
+Compiling .pio\build\esp32dev\bt\common\osi\fixed_queue.c.o
+Compiling .pio\build\esp32dev\bt\common\osi\pkt_queue.c.o
+Compiling .pio\build\esp32dev\bt\common\osi\fixed_pkt_queue.c.o
+Compiling .pio\build\esp32dev\bt\common\osi\future.c.o
+Compiling .pio\build\esp32dev\bt\common\osi\hash_functions.c.o
+Compiling .pio\build\esp32dev\bt\common\osi\hash_map.c.o
+Compiling .pio\build\esp32dev\bt\common\osi\list.c.o
+Compiling .pio\build\esp32dev\bt\common\osi\mutex.c.o
+Compiling .pio\build\esp32dev\bt\common\osi\thread.c.o
+Compiling .pio\build\esp32dev\bt\common\osi\osi.c.o
+Compiling .pio\build\esp32dev\bt\common\osi\semaphore.c.o
+Compiling .pio\build\esp32dev\bt\common\ble_log\deprecated\ble_log_spi_out.c.o
+Compiling .pio\build\esp32dev\bt\common\tinycrypt\src\utils.c.o
+Compiling .pio\build\esp32dev\bt\common\tinycrypt\src\sha256.c.o
+Compiling .pio\build\esp32dev\bt\common\tinycrypt\src\ecc.c.o
+Compiling .pio\build\esp32dev\bt\common\tinycrypt\src\ctr_prng.c.o
+Compiling .pio\build\esp32dev\bt\common\tinycrypt\src\ctr_mode.c.o
+Compiling .pio\build\esp32dev\bt\common\tinycrypt\src\aes_decrypt.c.o
+Compiling .pio\build\esp32dev\bt\common\tinycrypt\src\aes_encrypt.c.o
+Compiling .pio\build\esp32dev\bt\common\tinycrypt\src\ccm_mode.c.o
+Compiling .pio\build\esp32dev\bt\common\tinycrypt\src\ecc_dsa.c.o
+Compiling .pio\build\esp32dev\bt\common\tinycrypt\src\cmac_mode.c.o
+Compiling .pio\build\esp32dev\bt\common\tinycrypt\src\ecc_dh.c.o
+Compiling .pio\build\esp32dev\bt\common\tinycrypt\src\hmac_prng.c.o
+Compiling .pio\build\esp32dev\bt\common\tinycrypt\src\ecc_platform_specific.c.o
+Compiling .pio\build\esp32dev\bt\common\tinycrypt\src\hmac.c.o
+Compiling .pio\build\esp32dev\bt\common\tinycrypt\src\cbc_mode.c.o
+Compiling .pio\build\esp32dev\bt\common\tinycrypt\port\esp_tinycrypt_port.c.o
+Compiling .pio\build\esp32dev\bt\controller\esp32\bt.c.o
+Compiling .pio\build\esp32dev\bt\controller\esp32\hli_api.c.o
+Compiling .pio\build\esp32dev\bt\controller\esp32\hli_vectors.S.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\api\esp_a2dp_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\api\esp_avrc_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\api\esp_bluedroid_hci.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\api\esp_bt_device.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\api\esp_bt_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\api\esp_gap_ble_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\api\esp_gap_bt_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\api\esp_gatt_common_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\api\esp_gattc_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\api\esp_gatts_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\api\esp_hidd_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\api\esp_hidh_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\api\esp_hf_ag_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\api\esp_hf_client_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\api\esp_spp_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\api\esp_sdp_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\api\esp_l2cap_bt_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\api\esp_pbac_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\ar\bta_ar.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\av\bta_av_aact.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\av\bta_av_act.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\av\bta_av_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\av\bta_av_ca_act.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\av\bta_av_ca_sm.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\av\bta_av_cfg.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\av\bta_av_ci.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\av\bta_av_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\av\bta_av_sbc.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\av\bta_av_m24.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\av\bta_av_ssm.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\dm\bta_dm_act.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\dm\bta_dm_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\dm\bta_dm_cfg.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\dm\bta_dm_ci.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\dm\bta_dm_co.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\dm\bta_dm_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\dm\bta_dm_pm.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\dm\bta_dm_sco.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\dm\bta_dm_qos.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\gatt\bta_gatt_common.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\gatt\bta_gattc_act.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\gatt\bta_gattc_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\gatt\bta_gattc_cache.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\gatt\bta_gattc_ci.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\gatt\bta_gattc_co.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\gatt\bta_gattc_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\gatt\bta_gattc_utils.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\gatt\bta_gatts_act.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\gatt\bta_gatts_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\gatt\bta_gatts_co.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\gatt\bta_gatts_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\gatt\bta_gatts_utils.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hd\bta_hd_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hd\bta_hd_act.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hd\bta_hd_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hh\bta_hh_act.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hh\bta_hh_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hh\bta_hh_cfg.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hh\bta_hh_le.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hh\bta_hh_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hh\bta_hh_utils.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\jv\bta_jv_act.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\jv\bta_jv_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\jv\bta_jv_cfg.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\jv\bta_jv_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hf_ag\bta_ag_act.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hf_ag\bta_ag_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hf_ag\bta_ag_at.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hf_ag\bta_ag_cfg.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hf_ag\bta_ag_cmd.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hf_ag\bta_ag_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hf_ag\bta_ag_rfc.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hf_ag\bta_ag_sco.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hf_ag\bta_ag_sdp.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hf_client\bta_hf_client_act.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hf_client\bta_hf_client_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hf_client\bta_hf_client_at.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hf_client\bta_hf_client_cmd.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hf_client\bta_hf_client_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hf_client\bta_hf_client_rfc.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hf_client\bta_hf_client_sco.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\hf_client\bta_hf_client_sdp.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\pba\bta_pba_client_act.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\pba\bta_pba_client_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\pba\bta_pba_client_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\pba\bta_pba_client_sdp.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\sdp\bta_sdp.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\sdp\bta_sdp_act.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\sdp\bta_sdp_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\sdp\bta_sdp_cfg.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\sys\bta_sys_conn.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\sys\bta_sys_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\bta\sys\utl.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\core\btc_ble_storage.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\core\btc_config.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\core\btc_dev.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\core\btc_dm.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\core\btc_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\core\btc_profile_queue.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\core\btc_sec.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\core\btc_sm.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\core\btc_storage.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\core\btc_util.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\a2dp\bta_av_co.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\a2dp\btc_a2dp.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\a2dp\btc_a2dp_control.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\a2dp\btc_a2dp_sink.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\a2dp\btc_a2dp_sink_ext_coedc.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\a2dp\btc_a2dp_latm_raw.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\a2dp\btc_a2dp_source.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\a2dp\btc_a2dp_source_ext_codec.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\a2dp\btc_av.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\avrc\btc_avrc.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\avrc\bta_avrc_co.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\hf_ag\bta_ag_co.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\hf_ag\btc_hf_ag.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\hf_client\btc_hf_client.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\hf_client\bta_hf_client_co.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\hid\btc_hd.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\hid\btc_hh.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\hid\bta_hh_co.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\gap\btc_gap_ble.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\gap\btc_gap_bt.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\gap\bta_gap_bt_co.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\gatt\btc_gatt_common.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\gatt\btc_gatt_util.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\gatt\btc_gattc.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\gatt\btc_gatts.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\spp\btc_spp.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\sdp\btc_sdp.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\l2cap\btc_l2cap.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\btc\profile\std\pba\btc_pba_client.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\device\bdaddr.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\device\controller.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\device\interop.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\hci\hci_audio.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\hci\hci_hal_h4.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\hci\hci_layer.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\hci\hci_packet_factory.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\hci\hci_packet_parser.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\hci\packet_fragmenter.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\main\bte_init.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\main\bte_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\a2dp\a2d_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\a2dp\a2d_sbc.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\a2dp\a2d_m24.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avct\avct_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avct\avct_ccb.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avct\avct_l2c.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avct\avct_lcb.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avct\avct_lcb_act.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avdt\avdt_ad.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avdt\avdt_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avdt\avdt_ccb.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avdt\avdt_ccb_act.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avdt\avdt_l2c.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avdt\avdt_msg.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avdt\avdt_scb.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avdt\avdt_scb_act.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avrc\avrc_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avrc\avrc_bld_ct.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avrc\avrc_bld_tg.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avrc\avrc_opt.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avrc\avrc_pars_ct.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avrc\avrc_pars_tg.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avrc\avrc_sdp.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\avrc\avrc_utils.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\hid\hidd_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\hid\hidd_conn.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\hid\hidh_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\hid\hidh_conn.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btm\btm_acl.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btm\btm_ble.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btm\btm_ble_addr.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btm\btm_ble_adv_filter.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btm\btm_ble_batchscan.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btm\btm_ble_bgconn.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btm\btm_ble_cont_energy.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btm\btm_ble_gap.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btm\btm_ble_5_gap.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btm\btm_ble_multi_adv.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btm\btm_ble_privacy.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btm\btm_dev.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btm\btm_devctl.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btm\btm_inq.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btm\btm_bredr_pwr_ctrl.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btm\btm_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btm\btm_pm.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btm\btm_sco.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btm\btm_sec.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btu\btu_hcif.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btu\btu_init.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\btu\btu_task.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\gap\gap_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\gap\gap_ble.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\gap\gap_conn.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\gap\gap_utils.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\gatt\att_protocol.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\gatt\gatt_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\gatt\gatt_attr.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\gatt\gatt_auth.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\gatt\gatt_cl.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\gatt\gatt_db.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\gatt\gatt_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\gatt\gatt_sr.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\gatt\gatt_sr_hash.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\gatt\gatt_utils.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\goep\goepc_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\goep\goepc_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\hcic\hciblecmds.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\hcic\hcicmds.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\l2cap\l2c_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\l2cap\l2c_ble.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\l2cap\l2c_csm.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\l2cap\l2c_fcr.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\l2cap\l2c_link.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\l2cap\l2c_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\l2cap\l2c_ucd.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\l2cap\l2c_utils.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\l2cap\l2cap_client.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\obex\obex_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\obex\obex_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\obex\obex_tl_l2cap.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\obex\obex_tl_rfcomm.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\rfcomm\port_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\rfcomm\port_rfc.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\rfcomm\port_utils.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\rfcomm\rfc_l2cap_if.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\rfcomm\rfc_mx_fsm.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\rfcomm\rfc_port_fsm.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\rfcomm\rfc_port_if.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\rfcomm\rfc_ts_frames.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\rfcomm\rfc_utils.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\sdp\sdp_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\sdp\sdp_db.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\sdp\sdp_discovery.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\sdp\sdp_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\sdp\sdp_server.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\sdp\sdp_utils.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\smp\aes.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\smp\p_256_curvepara.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\smp\p_256_ecc_pp.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\smp\p_256_multprecision.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\smp\smp_act.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\smp\smp_api.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\smp\smp_br_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\smp\smp_cmac.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\smp\smp_keys.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\smp\smp_l2c.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\smp\smp_main.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\stack\smp\smp_utils.c.o
+Compiling .pio\build\esp32dev\bt\host\bluedroid\config\stack_config.c.o
+Compiling .pio\build\esp32dev\bt\common\btc\profile\esp\blufi\bluedroid_host\esp_blufi.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\bluedroid_host\adapter.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\api\core\esp_ble_mesh_ble_api.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\api\core\esp_ble_mesh_common_api.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\api\core\esp_ble_mesh_local_data_operation_api.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\api\core\esp_ble_mesh_low_power_api.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\api\core\esp_ble_mesh_networking_api.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\api\core\esp_ble_mesh_provisioning_api.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\api\core\esp_ble_mesh_proxy_api.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\api\models\esp_ble_mesh_config_model_api.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\api\models\esp_ble_mesh_generic_model_api.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\api\models\esp_ble_mesh_health_model_api.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\api\models\esp_ble_mesh_lighting_model_api.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\api\models\esp_ble_mesh_sensor_model_api.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\api\models\esp_ble_mesh_time_scene_model_api.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\btc\btc_ble_mesh_ble.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\btc\btc_ble_mesh_config_model.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\btc\btc_ble_mesh_generic_model.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\btc\btc_ble_mesh_health_model.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\btc\btc_ble_mesh_lighting_model.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\btc\btc_ble_mesh_prov.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\btc\btc_ble_mesh_sensor_model.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\btc\btc_ble_mesh_time_scene_model.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\common\atomic.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\common\buf.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\common\common.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\common\kernel.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\common\mutex.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\common\queue.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\common\timer.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\common\utils.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\storage\settings_nvs.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\storage\settings_uid.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\storage\settings.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\access.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\adv_common.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\beacon.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\cfg_cli.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\cfg_srv.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\crypto.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\fast_prov.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\friend.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\health_cli.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\health_srv.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\heartbeat.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\local.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\lpn.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\main.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\net.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\prov_common.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\prov_node.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\prov_pvnr.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\proxy_client.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\proxy_server.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\pvnr_mgmt.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\rpl.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\scan.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\core\test.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\models\common\device_property.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\models\common\model_common.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\models\client\client_common.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\models\client\generic_client.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\models\client\lighting_client.c.o
+Compiling .pio\build\esp32dev\bt\esp_ble_mesh\models\client\sensor_client.c.o

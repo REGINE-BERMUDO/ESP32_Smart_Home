@@ -1,0 +1,30 @@
+
+HTTP stream lifecycle
+$ g++ -std=c++17 -Wall -Wextra -Wno-unused-variable -I GatewayNode/test/host/include GatewayNode/test/host/test_stream.cpp -o <temporary executable>
+
+
+Compile exit: 0
+SSE handler: capacity, allocation failures, state updates, heartbeat, and disconnect cleanup passed.
+
+
+Test exit: 0
+
+LDR task
+$ gcc -std=c11 -Wall -Wextra -Wno-unused-parameter -I SensorNode/test/host/include SensorNode/test/host/test_ldr.c -o <temporary executable>
+
+
+Compile exit: 0
+LDR task: stable startup, light changes, chatter rejection, and bounded retries passed.
+
+
+Test exit: 0
+
+Relay reporting worker
+$ g++ -std=c++17 -Wall -Wextra -I RelayNode/test/host/include -I RelayNode/include RelayNode/test/host/test_state_reporter.cpp -o <temporary executable>
+
+
+Compile exit: 0
+State reporter: bounded retries, latest state, coalescing, and setup failure passed.
+
+
+Test exit: 0

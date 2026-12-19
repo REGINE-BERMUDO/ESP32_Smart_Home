@@ -1,0 +1,55 @@
+$ C:/Program Files/nodejs/node.exe --test GatewayNode/test/web_ui.test.cjs
+✔ ON and OFF stay on the page and update only the last accepted request (40.1379ms)
+✔ reported relay state drives highlights even when it disagrees with a web request (7.5807ms)
+✔ unknown, failed HTTP, invalid JSON data, and lost status clear the highlight (2.3609ms)
+✔ status polling does not overlap and recovers after a timed-out request (1.7486ms)
+✔ rapid taps keep controls responsive and send only the latest queued intent (2.6294ms)
+✔ click feedback is immediate and labelled pending while reported state remains truthful (1.6925ms)
+✔ a rejected command removes the pending preview and restores the latest relay report (1.3601ms)
+✔ live relay updates change the UI without waiting for polling or a web request (1.6221ms)
+✔ a late polling response cannot overwrite a newer live relay event (1.8852ms)
+✔ an accepted OFF checks reported state even when a healthy-looking stream stalls (1.9932ms)
+✔ post-command checks stop at a deadline or a live matching report (2.0216ms)
+✔ stream failures fall back to polling, clear stale state, and recover on reconnect (2.066ms)
+✔ a stream reset preserves a fresh OFF report while fallback is pending (2.8206ms)
+✔ initial loading is checking, then a real relay report replaces it (2.0832ms)
+✔ one failed HTTP read preserves fresh live state but genuine stale state expires (2.3832ms)
+✔ failed follow-up reads preserve recent reports, never invent OFF, and stop at the deadline (1.4523ms)
+✔ silent or malformed streams do not leave a stale glowing ON icon (1.4687ms)
+✔ HTTP rejection preserves the previous request and explains recovery (1.0212ms)
+✔ lost response does not claim that a relay command failed or succeeded (1.4245ms)
+✔ a timed-out request releases the controls without silently resending (2.0111ms)
+✔ theme selection restores and saves the preference with accessible selected state (1.2608ms)
+✔ blocked browser storage does not break theme switching or relay controls (1.0256ms)
+✔ a superseded HTTP failure cannot erase the latest pending click (3.186ms)
+✔ an unconfirmed preview expires back to the latest real report (1.6351ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 230.8485
+$ C:/msys64/ucrt64/bin/g++.exe -std=c++17 -Wall -Wextra -Wno-unused-variable -I GatewayNode/test/host/include GatewayNode/test/host/test_stream.cpp -o C:\Users\YESTIN~1\AppData\Local\Temp\esp32-smart-home-verification\stream.exe
+$ C:\Users\YESTIN~1\AppData\Local\Temp\esp32-smart-home-verification\stream.exe
+SSE handler: capacity, allocation failures, state updates, heartbeat, and disconnect cleanup passed.
+$ C:/msys64/ucrt64/bin/gcc.exe -std=c11 -Wall -Wextra -Wno-unused-parameter -I SensorNode/test/host/include SensorNode/test/host/test_ldr.c -o C:\Users\YESTIN~1\AppData\Local\Temp\esp32-smart-home-verification\ldr.exe
+$ C:\Users\YESTIN~1\AppData\Local\Temp\esp32-smart-home-verification\ldr.exe
+LDR task: stable startup, light changes, chatter rejection, and bounded retries passed.
+$ C:/msys64/ucrt64/bin/g++.exe -std=c++17 -Wall -Wextra -I RelayNode/test/host/include -I RelayNode/include RelayNode/test/host/test_state_reporter.cpp -o C:\Users\YESTIN~1\AppData\Local\Temp\esp32-smart-home-verification\report.exe
+$ C:\Users\YESTIN~1\AppData\Local\Temp\esp32-smart-home-verification\report.exe
+State reporter: bounded retries, latest state, coalescing, and setup failure passed.
+$ C:/Program Files/nodejs/node.exe --check GatewayNode/web/app.js
+$ C:/Program Files/CodeBlocks/MinGW/bin/cppcheck.exe --version
+Cppcheck 2.16.0
+$ C:/Program Files/CodeBlocks/MinGW/bin/cppcheck.exe --enable=warning,performance,portability --error-exitcode=1 --suppress=missingIncludeSystem --template={file}:{line}: {severity}: {message} [{id}] --std=c++17 -Dasm(x)= -IGatewayNode/test/host/include -IGatewayNode/include --suppress=subtractPointers:*/app_web.cpp:29 --suppress=subtractPointers:*/app_web.cpp:36 --suppress=subtractPointers:*/app_web.cpp:43 --suppress=subtractPointers:*/app_web.cpp:49 GatewayNode/src/app_web.cpp
+Checking GatewayNode\src\app_web.cpp ...
+Checking GatewayNode\src\app_web.cpp: asm(x)=...
+$ C:/Program Files/CodeBlocks/MinGW/bin/cppcheck.exe --enable=warning,performance,portability --error-exitcode=1 --suppress=missingIncludeSystem --template={file}:{line}: {severity}: {message} [{id}] --std=c11 -Dasm(x)= -ISensorNode/test/host/include -ISensorNode/include SensorNode/src/ldr.c
+Checking SensorNode\src\ldr.c ...
+Checking SensorNode\src\ldr.c: asm(x)=...
+$ C:/Program Files/CodeBlocks/MinGW/bin/cppcheck.exe --enable=warning,performance,portability --error-exitcode=1 --suppress=missingIncludeSystem --template={file}:{line}: {severity}: {message} [{id}] --std=c++17 -Dasm(x)= -IRelayNode/test/host/include -IRelayNode/include RelayNode/src/state_reporter.cpp
+Checking RelayNode\src\state_reporter.cpp ...
+Checking RelayNode\src\state_reporter.cpp: asm(x)=...
+Requested verification gates passed.

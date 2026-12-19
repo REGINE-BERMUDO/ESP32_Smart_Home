@@ -1,0 +1,24 @@
+Checking esp32-s3-devkitc-1 > cppcheck (platform: espressif32; board: esp32-s3-devkitc-1; framework: espidf)
+--------------------------------------------------------------------------------
+src\app_ble.cpp:34: [low:style] The function 'getRelayReportedState' is never used. [unusedFunction]
+src\app_ble.cpp:143: [low:style] The function 'setupGatewayMesh' is never used. [unusedFunction]
+src\app_ble.cpp:184: [low:style] The function 'sendRelayCommand' is never used. [unusedFunction]
+src\app_web.cpp:29: [high:error] Subtracting pointers that point to different objects [comparePointers]
+src\app_web.cpp:36: [high:error] Subtracting pointers that point to different objects [comparePointers]
+src\app_web.cpp:43: [high:error] Subtracting pointers that point to different objects [comparePointers]
+src\app_web.cpp:49: [high:error] Subtracting pointers that point to different objects [comparePointers]
+src\app_web.cpp:179: [low:style] Variable 'routes' can be declared as const array [constVariable]
+src\app_web.cpp:168: [low:style] The function 'setupWeb' is never used. [unusedFunction]
+src\app_wifi.cpp:46: [low:style] The function 'setupWiFi' is never used. [unusedFunction]
+========================== [PASSED] Took 1.93 seconds ==========================
+
+Component     HIGH    MEDIUM    LOW
+-----------  ------  --------  -----
+src            4        0        6
+
+Total          4        0        6
+
+Environment         Tool      Status    Duration
+------------------  --------  --------  ------------
+esp32-s3-devkitc-1  cppcheck  PASSED    00:00:01.930
+========================= 1 succeeded in 00:00:01.930 =========================
